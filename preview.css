@@ -1,0 +1,5 @@
+.preview-badge{position:fixed;bottom:.5rem;left:50%;transform:translateX(-50%);z-index:2147483000;max-width:calc(100vw - 1rem);box-sizing:border-box;padding:.2rem .7rem;border-radius:999px;background:rgba(32,32,32,.88);color:#fff;font:600 .72rem/1.4 Cairo,Arial,sans-serif;text-align:center;pointer-events:none;direction:ltr}
+.preview-badge span{unicode-bidi:isolate}
+body{padding-bottom:2.4rem}
+.preview-note{margin:1rem 0 0;padding:.75rem 1rem;border:2px solid #8a6d00;border-radius:.5rem;background:#fff7d6;color:#3b2f00;font-weight:600}
+@media (max-width:30rem){.preview-badge{font-size:.62rem;padding:.2rem .5rem;bottom:.25rem}body{padding-bottom:3.2rem}}
