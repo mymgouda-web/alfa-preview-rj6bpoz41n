@@ -1,0 +1,33 @@
+.partner-contact { max-width: 48rem; padding-block: clamp(2rem,4vw,3.5rem); }
+.partner-contact h1 { margin: 0; line-height: 1.25; font-size: clamp(2rem,4vw,3.2rem); color: var(--forest); text-wrap: balance; }
+.partner-contact > p:first-of-type { max-width: 65ch; margin-block: .8rem 1.5rem; color: var(--muted); }
+.pc-form, .pc-notes { display: grid; gap: 1rem 1.4rem; padding-block-start: 1.25rem; border-block-start: 1px solid var(--line); }
+.pc-field { display: grid; align-content: start; min-width: 0; gap: .4rem; }
+.pc-field label { font-weight: 650; }
+.pc-field input, .pc-field textarea, .pc-field select { width: 100%; min-height: 2.85rem; border: 1px solid #758579; border-radius: .35rem; background: #fff; color: var(--ink); padding: .65rem .8rem; font: inherit; }
+.pc-field textarea { resize: vertical; }
+.pc-notes textarea { height: 7.25rem; min-height: 6rem; line-height: 1.6; }
+.pc-form .btn { justify-self: start; }
+.pc-consent { display: flex; align-items: flex-start; gap: .7rem; padding-block: .35rem; min-height: 44px; cursor: pointer; }
+.pc-consent input { flex: none; width: 1.32rem; height: 1.32rem; margin: .24rem 0 0; accent-color: var(--forest); }
+.pc-form > a { display: inline-flex; align-items: center; min-height: 44px; justify-self: start; }
+.pc-error { border-inline-start: .25rem solid #984325; padding-inline-start: .8rem; }
+.pc-field [aria-invalid="true"] { border-color: #984325; }
+.pc-note-actions:not([hidden]) { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.pc-note-print { display: none; }
+@media (min-width: 42rem) {
+  .pc-form { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pc-form > * { grid-column: 1 / -1; }
+  .pc-form > .pc-field:has(#pc-role, #pc-action, #pc-preferredLanguage, #pc-preferredDate) { grid-column: auto; }
+}
+@media print {
+  .site-header,.site-footer,.skip-link,.pc-note-actions { display: none !important; }
+  .pc-notes[data-enhanced] textarea { display: none; }
+  .pc-notes[data-enhanced] .pc-note-print { display: block; white-space: pre-wrap; overflow-wrap: anywhere; border-block-end: 1px solid #777; min-height: 2rem; padding-block: .4rem; }
+  .pc-notes[data-enhanced] .pc-note-print:empty { min-height: 23mm; }
+  .partner-contact { width: 100%; max-width: none; padding: 0; }
+  .partner-contact h1 { font-size: 22pt; }
+  .pc-notes { display: block; border: 0; padding: 0; }
+  .pc-notes .pc-field { display: block; margin-block: 1rem; }
+  .pc-notes label { display: block; break-after: avoid; }
+}

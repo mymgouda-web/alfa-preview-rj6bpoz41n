@@ -1,0 +1,106 @@
+.importer-content { --importer-gap: clamp(1rem, 2.25vw, 2rem); }
+.importer-heading p, .importer-content p { max-width: 72ch; }
+.importer-content h2 {
+  margin-block: 0 .6rem;
+  color: var(--forest);
+  font-size: clamp(1.35rem, 2.25vw, 2rem);
+  line-height: 1.35;
+}
+.importer-choices, .importer-guides, .importer-destinations {
+  display: grid;
+  gap: var(--importer-gap);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.importer-choice, .importer-reference, .importer-market, .importer-form, .importer-trade { min-width: 0; }
+.importer-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.15rem, 2.5vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  color: var(--ink);
+  background: #eee9d9;
+}
+.importer-choice:first-child { color: var(--ivory); background: var(--forest); border-color: var(--forest); }
+.importer-choice:first-child h2 { color: inherit; }
+.importer-choice p { flex: 1; margin: 0 0 1.2rem; }
+.importer-choice .btn { border-color: var(--ivory); color: var(--forest); background: var(--ivory); }
+.importer-choice .btn:hover { background: #f3e3c5; border-color: #f3e3c5; }
+.importer-choice .text-link {
+  justify-content: center;
+  min-height: 44px;
+  padding: .55rem 1.25rem;
+  border: 1px solid var(--forest);
+  border-radius: 3px;
+  text-decoration: none;
+  text-align: center;
+  line-height: 1.55;
+}
+.importer-choice .text-link:hover { background: var(--ivory); text-decoration: underline; }
+.importer-guides, .importer-destinations { margin-block-start: clamp(2rem, 3.8vw, 3.5rem); }
+.importer-guides { align-items: start; }
+.importer-reference { padding-block: .3rem; }
+.importer-reference ul, .importer-trade ul { margin-block: .85rem; padding: 0; list-style: none; }
+.importer-reference li, .importer-trade li { border-block-end: 1px solid var(--line); }
+.importer-reference li a, .importer-trade li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: .4rem;
+  line-height: 1.5;
+}
+.importer-market, .importer-trade {
+  padding: clamp(1.1rem, 2.2vw, 1.85rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.importer-market { background: #edf0e5; }
+.importer-market h2, .importer-trade h2 { font-size: clamp(1.2rem, 1.9vw, 1.65rem); }
+.importer-market .text-link { margin-block-start: .5rem; }
+.importer-season, .importer-selection {
+  padding: .25rem .9rem;
+  border-inline-start: 3px solid var(--olive);
+}
+.importer-selection { margin-block-start: .75rem; }
+.importer-selection a { vertical-align: middle; }
+.importer-doc { margin-block: 1rem; padding-block: 1rem; border-block: 1px solid var(--line); }
+.importer-doc h3 { margin: 0 0 .5rem; }
+.importer-destinations { align-items: start; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.importer-form, .importer-trade { scroll-margin-block-start: 1.5rem; }
+.importer-form {
+  width: 100%;
+  max-width: none;
+  padding: clamp(1.1rem, 2.6vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-block-start: 3px solid var(--forest);
+  background: var(--card);
+}
+.importer-form form { margin-block-start: 1.25rem; }
+.importer-form small { color: var(--muted); font-weight: 400; }
+.importer-form select, .importer-form input:not([type=checkbox]), .importer-form textarea {
+  width: 100%;
+  max-width: 100%;
+  min-height: 46px;
+  padding: .6rem .75rem;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #879583;
+  border-radius: 4px;
+  font: inherit;
+}
+.importer-form .consent-row { margin-block: .8rem; }
+.importer-form .consent-row label a { display: inline; }
+.importer-options { margin-block: 1rem; padding-block: .25rem; border-block: 1px solid var(--line); }
+.importer-options summary { min-height: 44px; padding-block: .5rem; cursor: pointer; font-weight: 600; }
+.importer-options .form-field { margin-block-start: .8rem; }
+.importer-trade { background: #f4efdf; border-block-start: 3px solid var(--amber); }
+.importer-trade p + p { margin-block-start: .7rem; }
+.importer-trade li { border-color: #d4cebc; }
+@media (max-width: 46rem) {
+  .importer-choices, .importer-guides, .importer-destinations { grid-template-columns: 1fr; }
+}
+@media (max-width: 27rem) {
+  /* The Arabic introduction wraps to two lines in the system fallback font. */
+  :lang(ar) .importer-heading p { min-block-size: 2lh; }
+}

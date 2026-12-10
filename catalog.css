@@ -1,0 +1,162 @@
+.catalog-crumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .15rem .65rem;
+  margin-block-end: .5rem;
+  font-size: .875rem;
+}
+.catalog-crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-underline-offset: .25em;
+}
+.cultivar-heading { background: var(--ivory); }
+.cultivar-lead {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: clamp(1.25rem, 5vw, 5rem);
+}
+.cultivar-intro .cultivar-season { margin-block: .65rem; color: var(--forest); }
+.cultivar-intro .btn { margin-block-start: .7rem; }
+.cultivar-lead-photo img {
+  width: 100%;
+  aspect-ratio: 12 / 7;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+.cultivar-lead-photo figcaption { margin-block-start: .4rem; color: var(--muted); font-size: .85rem; }
+.cultivar-docs { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-block-start: .5rem; }
+.catalog-content { --catalog-gap: clamp(1rem, 2.4vw, 2rem); }
+.catalog-content h2 {
+  margin-block: 0 .75rem;
+  color: var(--forest);
+  font-size: clamp(1.35rem, 2vw, 1.95rem);
+  line-height: 1.35;
+}
+.catalog-content p { max-width: 72ch; }
+.catalog-cards {
+  display: grid;
+  gap: var(--catalog-gap);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+}
+.catalog-category {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: .85rem;
+  min-width: 0;
+  padding: clamp(.85rem, 1.5vw, 1.35rem);
+  color: var(--ink);
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.catalog-category img {
+  width: clamp(3.75rem, 7vw, 6rem);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.catalog-category h2 { margin: 0; font-size: clamp(1.12rem, 1.7vw, 1.5rem); }
+.catalog-category p { margin: .3rem 0 0; color: var(--muted); font-size: .92rem; line-height: 1.55; }
+.catalog-next { color: var(--forest); font-size: 1.35rem; line-height: 1; }
+.catalog-category:hover, .catalog-varieties a:hover { border-color: var(--olive); background: #f1f3e9; }
+.catalog-credit, .catalog-photo figcaption { color: var(--muted); font-size: .85rem; line-height: 1.6; }
+.catalog-credit { margin-block-start: .8rem; }
+.catalog-detail {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 2fr) minmax(13rem, 1fr);
+  gap: var(--catalog-gap);
+}
+.cultivar-facts, .catalog-family, .catalog-photo, .catalog-farms {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1rem, 2.3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+.cultivar-facts, .catalog-family { border-block-start: 3px solid var(--forest); }
+.catalog-family > p { margin-block-start: .8rem; }
+.catalog-varieties, .catalog-farms ul { margin: 0; padding: 0; list-style: none; }
+.catalog-varieties a, .catalog-farms li { border-block-end: 1px solid var(--line); }
+.catalog-varieties a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  min-height: 65px;
+  padding: .75rem .4rem;
+  color: var(--forest);
+  text-decoration: none;
+}
+.catalog-varieties strong, .catalog-varieties bdi { display: inline-block; }
+.catalog-varieties bdi { margin-inline-start: .55rem; color: var(--muted); font-size: .92rem; }
+.catalog-photo {
+  display: grid;
+  justify-items: start;
+  gap: .85rem;
+  background: #edf0e5;
+}
+.catalog-photo img { width: min(100%, 9rem); aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
+.catalog-farms h2 { font-size: 1.15rem; }
+.catalog-farms li:last-child { border: 0; }
+.cultivar-facts dl {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) minmax(0, 1.65fr);
+  margin: 1rem 0 0;
+}
+.cultivar-facts dt, .cultivar-facts dd {
+  margin: 0;
+  padding-block: .8rem;
+  border-block-start: 1px solid var(--line);
+}
+.cultivar-facts dt { padding-inline-end: .7rem; font-size: .92rem; color: var(--muted); }
+.cultivar-facts dd { color: var(--ink); font-weight: 600; }
+.cultivar-names { user-select: all; }
+.copy-cultivar {
+  min-height: 44px;
+  margin-inline-start: .5rem;
+  padding: .2rem .6rem;
+  border: 1px solid #9ca996;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--forest);
+  font: inherit;
+  font-size: .85rem;
+  cursor: pointer;
+}
+.copy-cultivar:hover { background: var(--ivory); }
+.copy-response { display: block; color: var(--muted); font-size: .85rem; font-weight: 400; }
+.catalog-guide, .catalog-enquiry { margin-block-start: clamp(1.6rem, 3.2vw, 3rem); }
+.catalog-guide { padding-block-start: 1.4rem; border-block-start: 1px solid var(--line); }
+.catalog-guide p + p { margin-block-start: .65rem; }
+.catalog-enquiry { padding: clamp(1.1rem, 2.5vw, 2.25rem); background: #edf0e5; border-radius: var(--radius); }
+.catalog-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.2rem; margin-block-start: 1rem; }
+.catalog-actions a { max-width: 100%; }
+.cultivar-comparison > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.cultivar-comparison figure { margin: 0; }
+.cultivar-comparison img { max-width: 100%; height: auto; }
+@media (max-width: 46rem) {
+  .cultivar-lead { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  .catalog-detail { grid-template-columns: 1fr; }
+  .catalog-photo { grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+  .catalog-photo img { width: clamp(3.75rem, 13vw, 6rem); }
+}
+@media (max-width: 34rem) {
+  .cultivar-facts dl { display: block; }
+  .cultivar-facts dt { padding-block: .75rem .15rem; }
+  .cultivar-facts dd { padding-block: 0 .65rem; border: 0; }
+  .catalog-actions { align-items: start; flex-direction: column; }
+}
+@media print {
+  .catalog-enquiry, .copy-cultivar, .copy-response, .catalog-crumbs, .cultivar-intro .btn { display: none; }
+  .catalog-photo, .cultivar-facts { break-inside: avoid; }
+}
